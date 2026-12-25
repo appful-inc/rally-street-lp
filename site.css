@@ -1,0 +1,10 @@
+html{line-break:strict;word-break:normal;overflow-wrap:anywhere;font-kerning:normal}
+body{margin:0;background:#efeaff;color:#1b1638;font:16px/1.9 "Hiragino Sans",system-ui,sans-serif}
+main{max-width:42em;margin:auto;background:#fff;padding:2em 1.5em 3em;min-height:100vh;box-sizing:border-box}
+header{display:inline-block;background:#4a22c9;color:#dfff28;font-weight:900;letter-spacing:.04em;font-size:.85em;padding:.3em 1.2em;border-radius:.5em}
+h1{font-size:clamp(1.45em,5.5vw,2em);line-height:1.45;margin:.7em 0;text-wrap:balance}
+h2{font-size:1.15em;line-height:1.55;margin:2em 0 .4em;border-left:.3em solid #7a4dff;padding-left:.75em}
+p{margin:.4em 0 1em;text-wrap:pretty}a{color:#4a22c9;text-underline-offset:.25em;font-weight:700}
+footer{margin-top:3em;border-top:1px solid #d9d2f5;padding-top:1.2em;font-size:.9em}nav{display:flex;flex-wrap:wrap;gap:.4em 1.5em}
+@media(min-width:40em){main{padding:3em 4em}}
+h2 span{display:inline-block}
